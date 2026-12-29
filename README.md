@@ -34,7 +34,7 @@ I built the technical side of this project: the three Dify assistants, the Zapie
 
 **Intake Assistant.** Staff paste a patient's own words. The assistant returns a structured record that quotes the patient, lists what is missing, and sets a red-flag tier. It never explains a cause.
 
-**Education Assistant.** Staff paste an intake record and the exercises the physiotherapist prescribed. The assistant writes a one-page handout. It adds no exercise, no medicine advice, and no recovery time. A knowledge base of ten NHS leaflets supplies plain descriptions only.
+**Education Assistant.** Staff paste an intake record and the exercises the physiotherapist prescribed. The assistant writes a one-page handout. It adds no exercise, no medicine advice, and no recovery time. A knowledge base of 10 NHS leaflets supplies plain descriptions only.
 
 **Content Assistant.** Staff name a topic. The assistant drafts a week of general posts, with no patient stories and no cure claims, for a person to approve.
 
